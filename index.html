@@ -1,0 +1,99 @@
+<!-- File: index.html -->
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="index.css" />
+        <!-- TODO 1: Add a favicon and a title -->
+             <link rel="icon" href="./assets/Grid-2x2.svg" type="image/svg+xml" />
+             <title>Lee Wai Cheung - Portfolio</title>
+    </head>
+    <body>
+        <nav>
+            <!-- TODO 2: Add an logo and a name -->
+            <a href="./" id="logo">
+                <img src="./assets/Grid-2x2.svg" alt="Logo" />
+                Lee Wai Cheung
+            </a>
+
+            <button id="anchor-list-trigger" onclick="toggleAnchorList()">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentcolor">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M 3 6 h 18 M 3 12 h 18 M 3 18 h 18" />
+                </svg>
+            </button>
+
+            <!-- TODO 3: Add the URL to your GitHub Pages repository -->
+            <ul id="anchor-list">
+                <li><a href="https://github.com/yaesakura20050430-lang/yaesakura20050430-lang.github.io"
+           target="_blank"
+           rel="noopener noreferrer">
+            GitHub</a></li>
+            </ul>
+        </nav>
+
+        <div id="section-container">
+            <section id="hero">
+                <!-- TODO 4: Assign an h1 heading and a short description about you -->
+                <!-- TODO 4: Replace the 2 <span>...</span> tags with 2 appropriate tags -->
+                <div>
+                    <h1>Hi, I'm Lee Wai Cheung</h1>
+                    <p>I am a Computer Science student at HKUST</p>
+                </div>
+                <!-- TODO 4: Add an avatar -->
+                <img id="avatar" src="./assets/images.png "alt="Avatar" />
+            </section>
+
+            <hr />
+
+            <section id="about">
+                <h2>About</h2>
+                <!-- TODO 5: A short paragraph about you -->
+                <p>I am currently studying Computer Science at HKUST.
+                    I enjoy learning programming, building small side projects. </p>
+            </section>
+
+            <hr />
+
+            <section id="skills">
+                <h2>Skills</h2>
+                <!-- TODO 6: Elaborate more skills using HTML elements -->
+                <div id="skill-set">
+                     <div class="skill">
+        <img src="./assets/Grid-2x2.svg" alt="HTML icon" />
+        <span>HTML</span>
+        </div>
+        <div class="skill">
+        <img src="./assets/Grid-2x2.svg" alt="CSS icon" />
+        <span>CSS</span>
+        </div>
+        <div class="skill">
+        <img src="./assets/Grid-2x2.svg" alt="Python icon" />
+        <span>Python</span>
+        </div>
+                </div>
+            </section>
+
+            <hr />
+
+            <section id="contact">
+                <h2>Contact</h2>
+                <!-- TODO 7: Put your HKUST email without the domain -->
+                <p>wcleeaq@connect.ust.hk</p>
+            </section>
+        </div>
+
+        <footer>An assessment for COMP 4900 (Fall 2025)</footer>
+
+        <script>
+            function toggleAnchorList() {
+                const anchor_list = document.getElementById("anchor-list");
+                if (window.getComputedStyle(anchor_list).getPropertyValue("--show-anchor-list") == "none") {
+                    anchor_list.style.setProperty("--show-anchor-list", "block");
+                }
+                else {
+                    anchor_list.style.setProperty("--show-anchor-list", "none");
+                }
+            }
+        </script>
+    </body>
+</html>
